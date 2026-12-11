@@ -244,12 +244,12 @@
 [^2]: قانون اساسی جمهوری اسلامی ایران، اصل ۳۰ و بند ۳ اصل ۳. سامانه‌ی قوانین مرکز پژوهش‌های مجلس: https://rc.majlis.ir/fa/law/show/132239
 [^3]: شورای نگهبان. (۱۳۶۳). نظر تفسیری درباره‌ی اصل ۳۰، دایره‌ی شمول «وسایل آموزش و پرورش رایگان»، شماره‌ی ۱۵۴۳، ۱۳۶۳/۵/۱۷. سامانه‌ی قوانین معاونت حقوقی ریاست‌جمهوری.
 [^4]: شورای نگهبان. (۱۳۶۵). نظر تفسیری درباره‌ی اصل ۳۰، دریافت شهریه از دانشجویان، شماره‌ی ۵۵۷۸، ۱۳۶۵/۲/۱۶. سامانه‌ی قوانین معاونت حقوقی ریاست‌جمهوری.
-[^5]: Friedman, M. (1955). The role of government in education. https://www.edchoice.org/about/legacy/articles/the-role-of-government-in-education/ (صفحه‌ی چاپی: نیازمند منبع)
+[^5]: Friedman, M. (1955). The role of government in education. https://www.edchoice.org/about/legacy/articles/the-role-of-government-in-education/ چاپ نخست: R. A. Solo (Ed.), *Economics and the Public Interest*, Rutgers University Press, 1955؛ بازنشر: *Capitalism and Freedom*, 1962, ch. 6
 [^6]: Bourdieu, P. (1986). The forms of capital. In J. Richardson (Ed.), *Handbook of Theory and Research for the Sociology of Education* (pp. 241–258). https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu-forms-capital.htm
 [^7]: Sullivan, A. (2001). Cultural capital and educational attainment. *Sociology, 35*(4), 893–912. https://doi.org/10.1177/0038038501035004006. مطالعه‌ی ۴۶۵ دانش‌آموز در چهار مدرسه به این مقاله تعلق دارد، نه مقاله‌ی سال ۲۰۰۷.
 [^8]: Lareau, A., & Weininger, E. (2003). Cultural capital in educational research: A critical assessment. *Theory and Society, 32*, 567–606 (دو پیش‌فرض در ص ۵۶۸). https://doi.org/10.1023/B:RYSO.0000004951.04408.b0
 [^9]: Bourdieu, P., & Passeron, J.-C. (1990). *Reproduction in Education, Society and Culture* (R. Nice, Trans.). Sage، صفحه‌های ۵، ۱۵۳، ۱۵۴ و ۱۵۹.
-[^10]: Bowles, S., & Gintis, H. (2002). Schooling in capitalist America revisited. *Sociology of Education, 75*(1), 1–18. https://cpi.stanford.edu/_media/pdf/Reference%20Media/Bowles_Gintis_2002_Education.pdf (شماره‌ی صفحه: نیازمند منبع)
+[^10]: Bowles, S., & Gintis, H. (2002). Schooling in capitalist America revisited. *Sociology of Education, 75*(1), 1–18. https://cpi.stanford.edu/_media/pdf/Reference%20Media/Bowles_Gintis_2002_Education.pdf (کل مقاله ص ۱–۱۸؛ صفحه‌ی دقیق این ادعا تطبیق نشد)
 [^11]: Ball, S., & Youdell, D. (2008). *Hidden privatisation in public education.* Education International. https://www.ei-ie.org/file/467
 [^12]: Hsieh, C.-T., & Urquiola, M. (2006). The effects of generalized school choice on achievement and stratification: Evidence from Chile's voucher program. *Journal of Public Economics, 90*(8–9), 1477–1503. https://doi.org/10.1016/j.jpubeco.2005.11.002 ؛ نسخه‌ی کاری: NBER Working Paper 10008 (2003). https://www.nber.org/papers/w10008
 [^13]: Epple, D., Romano, R., & Urquiola, M. (2015). *School vouchers: A survey of the economics literature.* NBER Working Paper 21523. https://www.nber.org/papers/w21523.pdf
