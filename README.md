@@ -1,23 +1,28 @@
-# آموزش؛ حق یا امتیاز؟ — ریپوی بازنگری
+# آموزش؛ حق یا امتیاز؟
 
-این ریپو دور بازنگری کتاب [`china-edu-justice-book`](https://github.com/thechurchofzacidriver/china-edu-justice-book) است و نسخهٔ منتشرشدهٔ وب از همین‌جا ساخته می‌شود.
+**الگوگیری از آموزش چین برای عدالت آموزشی ایران** · پیش‌نویس برای نقد
 
-- **خواندن کتاب:** https://thechurchofzacidriver.github.io/china-edu-justice/ (فایل `html/index.html` همین ریپو با نسخهٔ روی سایت یکسان است).
-- **گزارش خطا و نقد:** [Issues](https://github.com/thechurchofzacidriver/china-edu-justice-revision/issues)؛ سایت برای «متن و داده‌ها» و «گزارش خطا» به همین ریپو پیوند می‌دهد.
+وقتی فرصت آموزشی بهتر به توان پرداخت خانواده گره می‌خورد، از تجربهٔ چین چه می‌توان برای عدالت آموزشی ایران آموخت؟ کتاب ابزارهای سیاستی چین را می‌سنجد، نه شیوهٔ حکمرانی‌اش را، و هیچ ابزاری را بدون ارزیابی زمینهٔ نهادی ایران پیشنهاد نمی‌کند.
 
-## نسبت با `china-edu-justice-book`
-از مقایسهٔ دو ریپو:
-- همان فایل‌های `book/` را دارد، ولی پیش‌نویس فصل‌ها، مقدمه، نتیجه‌گیری و سند تحویل r34 اینجا ویرایش تازه‌تری دارند.
-- این فایل‌ها فقط اینجا هستند: یادداشت‌های پژوهشی فصل‌های ۵ تا ۷ و نتیجه‌گیری، گزارش‌های ویرایش زبانی (`vira-report-*`)، ممیزی مبنای بازبینی (`revision-baseline-audit-r01.md`)، یادداشت چارچوب نظری، چارچوب سنجش ظرفیت دولت و پیشنهاد بازنگری ادعاهای نظری و فصل ۱.
-- `html/` (فقط اینجا): `build.py` و `template.html` برای ساختن نسخهٔ وب. مسیرهای درون `build.py` مال محیط ساخت نویسنده است و پیش از اجرا باید تنظیم شود.
-- دفتر شواهد اسکیل (`skill/china-education-justice/references/evidence-ledger.md`) اینجا به‌روزتر است.
+- **خواندن کتاب:** https://thechurchofzacidriver.github.io/china-edu-justice/
+- **این ریپو** نسخهٔ بازنگری‌شدهٔ کتاب را دارد (پیش‌تر `china-edu-justice-revision` نام داشت و با ریپوی قدیمی کتاب یکی شد؛ ریپوی قدیمی بایگانی است).
 
-TODO: اینکه `china-edu-justice-book` بایگانی نسخهٔ پایه بماند یا با این ریپو یکی شود، تصمیم نویسنده است و در فایل‌ها نیامده است.
+## ساختار
+- `book/`: پیش‌نویس فصل‌ها (`china-edu-intro-draft-v01.md`، `china-edu-ch01-draft-v01.md` تا `ch07`، `china-edu-conclusion-draft-v01.md`)، پروندهٔ شواهد چین و ایران (`china-edu-evidence-*`)، واژه‌نامه، گزارش‌های ماژول‌ها و یادداشت‌های تحویل (`china-edu-handoff-*`).
+- `html/`: `build.py` و `template.html` برای ساخت نسخهٔ وب (مسیرهای درون `build.py` مال محیط ساخت نویسنده است و پیش از اجرا باید تنظیم شود).
+- `skill/china-education-justice/`: اسکیل پژوهش و نگارش کتاب؛ `SKILL.md` هماهنگ‌کننده، ۹ ماژول در `modules/` (از چارچوب‌بندی مسئله تا وارسی شواهد و سازگاری) و مرجع‌ها در `references/`.
 
-ممیزی مبنا (`book/revision-baseline-audit-r01.md`) خودش می‌گوید سندِ وضعیت مخزن است، نه تأیید علمی یا آمادگی انتشار.
+## ردیابی ادعاها
+ادعاها در `skill/china-education-justice/references/evidence-ledger.md` ثبت می‌شوند: هر ردیف کد، ادعا، منبع، سال داده، تاریخ دسترسی یا راستی‌آزمایی، وضعیت و یادداشت دارد. وضعیت‌ها: ✅ تأییدشده · 🟡 با قید · 🔍 نیازمند منبع · ⚖️ مورد اختلاف · ❌ ردشده. کتاب‌شناسی در `references/bibliography.md` است.
+
+## نسخه
+TODO: شمارهٔ نسخه در فایل‌های این ریپو پیدا نشد. سایت تاریخ «پیش‌نویس برای نقد، ۲۰ آذر ۱۴۰۵» را نشان می‌دهد.
+
+## نقد و گزارش خطا
+خطای عدد یا منبع، نقد ادعا و منبع بهتر را در [Issues](https://github.com/thechurchofzacidriver/china-edu-justice-book/issues) همین ریپو بنویسید. فصل و کد ادعا را بیاورید.
 
 ## مجوز
-سایت مجوز متن‌ها را CC BY-NC 4.0 اعلام می‌کند. TODO: این ریپو هنوز فایل LICENSE ندارد.
+CC BY-NC 4.0: استفادهٔ غیرتجاری با ذکر نام آزاد است. جزئیات در [LICENSE](LICENSE). این تحلیل‌ها مشاورهٔ حقوقی نیستند.
 
 ---
-*English:* Revision repo for the Persian book "Education: a right or a privilege?". It holds newer drafts of the chapters in `china-edu-justice-book`, plus research notes, language-edit reports, a baseline audit and the `html/` builder for the published web edition. The site links here for text, data and error reports. Licensed CC BY-NC 4.0.
+*English:* A Persian open draft asking what Iran can learn from China's education policy when better schooling is tied to what a family can pay. It weighs China's policy tools (a shared floor for compulsory schooling, per-pupil funding that follows the student, the national exam, the "Double Reduction" curbs on private tutoring), not its system of government. Its answer is conditional: public funding with accountable institutions looks necessary but not sufficient, and no Chinese tool reached "tested and effective at reducing inequality" in the book's evidence, so proposals should be piloted first. Claims are logged in an evidence ledger with status marks. Read online at the link above; this repo holds the revised text (merged from the former `china-edu-justice-revision`). Licensed CC BY-NC 4.0.
