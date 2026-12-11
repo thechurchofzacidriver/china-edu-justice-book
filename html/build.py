@@ -4,7 +4,7 @@ import re, json, html, sys, markdown
 
 BOOK = '/home/claude/china-edu-justice-revision/book/'
 GR = '/tmp/fan/graphs/'
-OUT = '/home/claude/bookhtml/index.html'
+OUT = '/home/claude/china-edu-justice-revision/html/index.html'
 
 CHAPS = [  # کلید، فایل، برچسب، گروه رنگ
     ('intro', 'china-edu-intro-draft-v01.md', 'مقدمه', 'f'),
@@ -104,7 +104,7 @@ for g in GRAPHS:
 GRAPHS = [g + (pages.index([p for p in pages if 'id="%s"' % g[0] in p['html']][0]),) for g in GRAPHS]
 
 css = open(GR + 'azgraphs.css', encoding='utf-8').read()
-js = open(GR + 'azgraphs.js', encoding='utf-8').read() + '\n' + open(GR + 'azhero.js', encoding='utf-8').read()
+js = open(GR + 'azgraphs.js', encoding='utf-8').read() + '\n' + open(GR + 'azhero.js', encoding='utf-8').read().replace('lb.textContent=n.label', 'lb.textContent=n.short||n.label').replace('R=24*Math.sqrt(n+.5)*1.1','R=46*Math.sqrt(n+.5)*1.1').replace('r=24*Math.sqrt(j+.5)*1.1','r=46*Math.sqrt(j+.5)*1.1')
 data = {'pages': [{k: p[k] for k in ('id', 'ch', 'h', 'nfn')} for p in pages],
         'chapters': [{k: c[k] for k in ('key', 'label', 'title', 'group', 'first', 'nfn')} | {'secs': c['secs']} for c in chapters],
         'graphs': [{'id': g[0], 't': g[3], 'cap': g[4], 'p': g[5]} for g in GRAPHS],
@@ -127,7 +127,7 @@ for i, p in enumerate(pages):
     page_html.append('<section class="page g-%s" id="p%d" data-i="%d" aria-hidden="true" tabindex="-1"><div class="bgb" aria-hidden="true"><i></i><i></i><i></i></div>%s<article class="art">%s<div class="prose">%s</div>%s</article><nav class="pnav" aria-label="بخش قبلی و بعدی"></nav></section>' % (
         c['group'], i + 2, i + 2, hero, sect, p['html'], fnb))
 
-tpl = open('/home/claude/bookhtml/template.html', encoding='utf-8').read()
+tpl = open('/home/claude/china-edu-justice-revision/html/template.html', encoding='utf-8').read()
 out = (tpl.replace('/*AZCSS*/', css).replace('/*AZJS*/', js)
        .replace('<!--PAGES-->', '\n'.join(page_html))
        .replace('/*DATA*/', 'var BOOK=' + json.dumps(data, ensure_ascii=False) + ';'))

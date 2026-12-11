@@ -309,7 +309,7 @@ var dep={ch01:['intro'],ch02:['ch01'],ch03:['ch01','ch02'],ch04:['ch01'],ch05:['
 var hc={f:'#2FD4C8',i:'#FF7A5C',c:'#A28BFF',p:'#F27BC0'};
 try{AZG.hero($('heroBox'),{title:'از حق تا برنامه',lead:'چارچوب، ایران، چین، و انتقال: نُه بخش کتاب و پیوند میانشان.',
  groups:Object.keys(BOOK.groups).map(function(g){return {id:g,label:BOOK.groups[g],color:hc[g]}}),
- nodes:CH.map(function(c){return {id:c.key,label:c.label+': '+c.title,group:c.group,from:dep[c.key]||[]}}),
+ nodes:CH.map(function(c){return {id:c.key,label:c.label+': '+c.title,short:c.label,group:c.group,from:dep[c.key]||[]}}),
  unit:{nodes:'بخش',groups:'گروه',edges:'پیوند'},openLabel:'خواندن',
  onOpen:function(id){CH.forEach(function(c){if(c.key===id)go(c.first+1)})}})}catch(e){console.warn(e)}
 

@@ -1897,17 +1897,17 @@ AZG.hero=function(box,o){
   var gHalo=el('g',{},svg),gRing=el('g',{},svg),gEd=el('g',{},svg),gPk=el('g',{},svg),gNd=el('g',{},svg),gCt=el('g',{},svg);
   el('circle',{cx:300,cy:262,r:150,class:'cn-ring'},gRing);el('circle',{cx:300,cy:262,r:236,class:'cn-ring'},gRing);
   var halos={},nodes={},idx=0;
-  groups.forEach(function(g){var c=CEN[g.id],n=counts[g.id]||1,R=24*Math.sqrt(n+.5)*1.1;
+  groups.forEach(function(g){var c=CEN[g.id],n=counts[g.id]||1,R=46*Math.sqrt(n+.5)*1.1;
     halos[g.id]=el('circle',{cx:c[0],cy:c[1],r:R+54,fill:'url(#azh-h-'+g.id+')',class:'cn-halo'},gHalo);
     var t=el('text',{x:c[0],y:c[1]-R-26,class:'cn-ct',fill:g.color},gCt);t.textContent=g.label});
   groups.forEach(function(g,gi){var c=CEN[g.id],list=o.nodes.filter(function(n){return n.group===g.id});
     list.forEach(function(n,j){
-      var r=24*Math.sqrt(j+.5)*1.1,a=j*2.399963+gi*1.1,deg=(n.from||[]).length+(outc[n.id]||0),rad=(5+Math.min(7,deg*.9))*SC;
+      var r=46*Math.sqrt(j+.5)*1.1,a=j*2.399963+gi*1.1,deg=(n.from||[]).length+(outc[n.id]||0),rad=(5+Math.min(7,deg*.9))*SC;
       var gg=el('g',{class:'cn-nd',tabindex:0,role:'link','aria-label':n.label,'data-id':n.id},gNd);
       el('circle',{r:rad*2.6,fill:'url(#azh-g-'+g.id+')',class:'glow'},gg);
       el('circle',{r:rad,fill:'none',stroke:g.color,class:'pulse',style:'--dl:'+((idx*.37)%3.4).toFixed(2)+'s'},gg);
       el('circle',{r:rad,fill:g.color,class:'dot'},gg);el('circle',{r:rad+11,fill:'transparent'},gg);
-      var lb=el('text',{y:-rad-9,class:'cn-lb'},gg);lb.textContent=n.label;
+      var lb=el('text',{y:-rad-9,class:'cn-lb'},gg);lb.textContent=n.short||n.label;
       var bx=c[0]+r*Math.cos(a),by=c[1]+r*Math.sin(a);
       nodes[n.id]={id:n.id,g:g.id,node:gg,bx:bx,by:by,x:bx,y:by,w:.35+(idx%5)*.07,ph:idx*1.7,A:3.5+(idx%3)*1.8};idx++})});
   var edges=edgesData.map(function(e){return {a:nodes[e.a],b:nodes[e.b],ia:e.a,ib:e.b,p:el('path',{class:'cn-ed',stroke:byG[nodesById[e.a].group].color},gEd)}});
@@ -2060,7 +2060,7 @@ var dep={ch01:['intro'],ch02:['ch01'],ch03:['ch01','ch02'],ch04:['ch01'],ch05:['
 var hc={f:'#2FD4C8',i:'#FF7A5C',c:'#A28BFF',p:'#F27BC0'};
 try{AZG.hero($('heroBox'),{title:'از حق تا برنامه',lead:'چارچوب، ایران، چین، و انتقال: نُه بخش کتاب و پیوند میانشان.',
  groups:Object.keys(BOOK.groups).map(function(g){return {id:g,label:BOOK.groups[g],color:hc[g]}}),
- nodes:CH.map(function(c){return {id:c.key,label:c.label+': '+c.title,group:c.group,from:dep[c.key]||[]}}),
+ nodes:CH.map(function(c){return {id:c.key,label:c.label+': '+c.title,short:c.label,group:c.group,from:dep[c.key]||[]}}),
  unit:{nodes:'بخش',groups:'گروه',edges:'پیوند'},openLabel:'خواندن',
  onOpen:function(id){CH.forEach(function(c){if(c.key===id)go(c.first+1)})}})}catch(e){console.warn(e)}
 
