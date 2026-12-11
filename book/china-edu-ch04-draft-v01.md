@@ -248,7 +248,7 @@
 [^40]: شورای دولتی، 国办发〔2018〕27号، ۲۵ آوریل ۲۰۱۸: https://www.gov.cn/zhengce/content/2018-05/02/content_5287465.htm
 [^41]: Hannum, E., Liu, X., & Wang, F. (2021). Estimating the effects of educational system consolidation: The case of China's rural school closure initiative. *Economic Development and Cultural Change, 70*(1), 485–528. https://doi.org/10.1086/711654 ؛ متن: https://arxiv.org/html/2203.17101
 [^42]: Hannum, E., & Wang, F. (2022). Fewer, better pathways for all? Intersectional impacts of rural school consolidation in China's minority regions. *World Development, 151*, 105734. https://arxiv.org/pdf/2204.01196
-[^43]: پژوهش جابه‌جایی معلم در مدارس ابتدایی و راهنمایی استان گانسو. *The Asia-Pacific Education Researcher* (۲۰۱۸). نام نویسندگان و عنوان دقیق باید از صفحه‌ی DOI تطبیق شود. https://doi.org/10.1007/s40299-018-0423-0
+[^43]: Wei, Y., & Zhou, S. (2019). Are better teachers more likely to move? Examining teacher mobility in rural China. *The Asia-Pacific Education Researcher*, 28, 171–179. https://doi.org/10.1007/s40299-018-0423-0
 [^44]: Balancing education and real estate: The impact of the teacher rotation policy on school district housing prices. (2024). *Finance Research Letters*, 69. https://doi.org/10.1016/j.frl.2024.106131
 [^45]: پژوهش شبیه‌سازی چندعاملی اثر سیاست چرخش معلم (۲۰۲۶). 华东师范大学学报（教育科学版）, 44(8), 51–69. https://xbjk.ecnu.edu.cn/CN/Y2026/V44/I8/51
 [^46]: 梁晨、李中清、张浩、李兰、阮丹青、康文林、杨善华. (2012). 无声的革命：北京大学与苏州大学学生社会来源研究（1952—2002）. 中国社会科学, (1), 98–118. نقد: 应星、刘云杉. (2015). "无声的革命"：被夸大的修辞. 社会, 35(2). https://www.society.shu.edu.cn/CN/Y2015/V35/I2/81
@@ -256,5 +256,5 @@
 [^48]: Jin, W., & Liu, X. (2025). Was the "noble son of a poor family" compensated or selected out? A follow-up study on the enrollment of two elite universities under the Special Program from 2018 to 2023. 华东师范大学学报（教育科学版）, 43(1), 113. https://xbjk.ecnu.edu.cn/EN/Y2025/V43/I1/113
 [^49]: Zhang, J., Zhou, Y., & Gong, C. (2024). The long-term effects of school consolidation on human capital formation. *Applied Economics*, 56(51), 6360–6374.
 [^50]: To live or not to live at school? Boarding school impact on standardized academic outcomes for left-behind, rural, and low-income students in China. (2025). *ECNU Review of Education*. https://doi.org/10.1177/2212585X251316334 (فراتحلیل ۹۱ اندازه‌ی اثر از ۴۹ مطالعه، به نقل همین مقاله).
-[^51]: پژوهش اثر شبانه‌روزی بر توانایی‌های شناختی و غیرشناختی ۵٬۶۶۰ دانش‌آموز پایه‌ی هفتم در ۱۶۰ مدرسه‌ی راهنمایی روستایی (۲۰۲۳). *BMC Public Health*. نام نویسندگان و عنوان دقیق باید از صفحه‌ی DOI تطبیق شود. https://doi.org/10.1186/s12889-023-16748-8
+[^51]: Chang, F., Huo, Y., Zhang, S., et al. (2023). The impact of boarding schools on the development of cognitive and non-cognitive abilities in adolescents. *BMC Public Health*, 23, 1852. https://doi.org/10.1186/s12889-023-16748-8
 [^52]: Chen, Q., Chen, Y., & Zhao, Q. (2020). Impacts of boarding on primary school students' mental health outcomes: Instrumental-variable evidence from rural northwestern China. *Economics & Human Biology*, 39.
