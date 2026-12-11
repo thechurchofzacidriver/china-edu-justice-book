@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>آموزش؛ حق یا امتیاز؟ الگوگیری از آموزش چین برای عدالت آموزشی ایران</title>
+<meta name="claude:search" content="نسخه‌ی وب کتابی فارسی درباره‌ی عدالت آموزشی در ایران و درس‌های نظام آموزش چین. خواننده فصل‌ها و بخش‌ها را صفحه‌به‌صفحه ورق می‌زند؛ صفحه‌ها روی هم می‌لغزند، منابع هر بخش در کشوی بازشونده است و نمودارهای رنگی داده‌ها را نشان می‌دهند. مانند کتاب الکترونیکی تعاملی یا کتابچه‌ی پژوهشی.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap">
+<style>/*AZCSS*/</style>
+<style>
+:root{
+ --bg:#F3F4FF;--sf:#FFFFFF;--tx:#17123D;--mu:#4F4A75;--bd:#D9D6F5;
+ --v:#5B35F0;--vs:#E7E1FF;--c:#E8452C;--cs:#FFE2DA;--m:#B8247A;--ms:#FBDDEE;--t:#0F7F78;--ts:#D4F3F0;
+ --hdr:rgba(243,244,255,.82);
+ --azg-g1:#5B35F0;--azg-g2:#E8452C;--azg-g3:#B8247A;--azg-g4:#0F7F78;
+ --azg-g1s:#E7E1FF;--azg-g2s:#FFE2DA;--azg-g3s:#FBDDEE;--azg-g4s:#D4F3F0;--azg-on:#ffffff;
+ --azg-tx:#17123D;--azg-mu:#4F4A75;--azg-bd:#D9D6F5;--azg-sf:#fff;--azg-sf2:#F3F1FF;--azg-ac:#5B35F0;
+}
+[data-theme=dark]{
+ --bg:#0E0B22;--sf:#17133A;--tx:#EEEBFF;--mu:#B3ADDB;--bd:#2E2860;
+ --v:#A996FF;--vs:#2A2160;--c:#FF8A6E;--cs:#4A1E18;--m:#F27BC0;--ms:#45163A;--t:#4FD1C5;--ts:#0F3A38;
+ --hdr:rgba(14,11,34,.8);
+ --azg-g1:#A996FF;--azg-g2:#FF8A6E;--azg-g3:#F27BC0;--azg-g4:#4FD1C5;
+ --azg-g1s:#2A2160;--azg-g2s:#4A1E18;--azg-g3s:#45163A;--azg-g4s:#0F3A38;--azg-on:#0E0B22;
+ --azg-tx:#EEEBFF;--azg-mu:#B3ADDB;--azg-bd:#2E2860;--azg-sf:#17133A;--azg-sf2:#1E1948;--azg-ac:#A996FF;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;font-size:17px;line-height:1.95;letter-spacing:0;-webkit-font-smoothing:antialiased}
+a{color:var(--v)}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px;border-radius:6px}
+button{font:inherit;color:inherit}
+.g-f{--k:var(--t);--ks:var(--ts)} .g-i{--k:var(--c);--ks:var(--cs)} .g-c{--k:var(--v);--ks:var(--vs)} .g-p{--k:var(--m);--ks:var(--ms)}
+
+/* سرآیند و پاورقی ثابت */
+.top{position:fixed;inset-inline:0;top:0;z-index:50;height:60px;display:flex;align-items:center;gap:6px;padding-inline:10px;background:var(--hdr);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--bd)}
+.top .ib{min-width:44px;height:44px;border:0;background:transparent;border-radius:22px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding-inline:10px;cursor:pointer;font-size:15px}
+.top .ib:hover{background:var(--vs)}
+.top .ttl{flex:1;min-width:0;font-size:14px;line-height:1.4;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .ttl b{color:var(--tx);font-weight:700}
+.prog{position:absolute;inset-inline-start:0;bottom:-1px;height:3px;width:100%;transform-origin:100% 50%;transform:scaleX(0);background:linear-gradient(270deg,var(--v),var(--m),var(--c))}
+.bot{position:fixed;inset-inline:0;bottom:0;z-index:50;height:56px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding-inline:10px;background:var(--hdr);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--bd);font-size:14px}
+.bot button{height:44px;min-width:44px;border:1px solid var(--bd);background:var(--sf);border-radius:22px;padding-inline:14px;cursor:pointer}
+.bot button:disabled{opacity:.4;cursor:default}
+.bot .pg{color:var(--mu);font-variant-numeric:tabular-nums}
+@media (max-width:560px){.bot .lbl{display:none}}
+
+/* صفحه‌ها که روی هم می‌لغزند */
+.page{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;background:var(--bg);padding:76px 0 90px;transform:translate3d(0,100%,0);visibility:hidden;transition:transform .75s cubic-bezier(.2,.8,.15,1),filter .75s,visibility 0s .75s;z-index:1;overscroll-behavior:contain;box-shadow:0 -30px 60px -30px rgba(23,18,61,.35)}
+.page.on{transform:none;visibility:visible;z-index:3;transition:transform .75s cubic-bezier(.2,.8,.15,1),filter .75s,visibility 0s}
+.page.under{transform:scale(.93) translate3d(0,-2%,0);filter:brightness(.8) saturate(.7);visibility:visible;z-index:2;border-radius:28px;overflow:hidden}
+.page.down{transform:translate3d(0,100%,0);visibility:visible;z-index:4}
+.bgb{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.bgb i{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}
+.bgb i:nth-child(1){width:520px;height:520px;inset-inline-end:-180px;top:-120px;background:radial-gradient(circle at 35% 35%,var(--ks),transparent 70%)}
+.bgb i:nth-child(2){width:300px;height:300px;inset-inline-start:-120px;top:40vh;background:radial-gradient(circle at 40% 40%,var(--vs),transparent 70%)}
+.bgb i:nth-child(3){width:220px;height:220px;inset-inline-end:8%;top:120vh;background:radial-gradient(circle at 40% 40%,var(--cs),transparent 70%)}
+.art{position:relative;z-index:1;max-width:780px;margin:0 auto;padding-inline:22px}
+.prose p,.prose li{max-width:66ch}
+.prose h3{font-size:21px;line-height:1.45;margin:38px 0 8px;color:var(--k)}
+.prose strong{color:var(--tx);font-weight:800}
+.prose ul,.prose ol{padding-inline-start:22px}
+.prose li{margin-bottom:6px}
+.prose li::marker{color:var(--k)}
+.sh{font-size:clamp(25px,4vw,36px);line-height:1.35;margin:18px 0 22px;font-weight:900;position:relative;padding-inline-start:22px}
+.sh::before{content:"";position:absolute;inset-inline-start:0;top:.35em;width:12px;height:12px;border-radius:50%;background:var(--k);box-shadow:16px 14px 0 -3px var(--c)}
+.fr a{text-decoration:none;font-size:12.5px;font-weight:700;background:var(--ks);color:var(--tx);border-radius:9px;padding:0 6px;margin-inline-start:2px}
+.tw{overflow-x:auto;margin:22px 0;border-radius:18px;border:1px solid var(--bd);background:var(--sf)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.75;font-variant-numeric:tabular-nums}
+th{background:var(--ks);text-align:start;font-weight:800;position:sticky;top:0}
+th,td{padding:10px 12px;border-bottom:1px solid var(--bd);vertical-align:top;min-width:70px}
+tr:last-child td{border-bottom:0}
+
+.gbox.azg,.gbox .azg{--azg-g1:var(--v);--azg-g2:var(--c);--azg-g3:var(--m);--azg-g4:var(--t);--azg-g1s:var(--vs);--azg-g2s:var(--cs);--azg-g3s:var(--ms);--azg-g4s:var(--ts);--azg-tx:var(--tx);--azg-mu:var(--mu);--azg-bd:var(--bd);--azg-sf:var(--sf)}
+/* هیروی فصل */
+.chhero{position:relative;z-index:1;min-height:calc(100vh - 150px);display:flex;flex-direction:column;justify-content:center;max-width:980px;margin:0 auto 40px;padding:30px 26px;overflow:hidden}
+.chhero .bub i{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.75),transparent 35%),var(--k);opacity:.9;animation:flt 9s ease-in-out infinite}
+.chhero .bub i:nth-child(1){width:150px;height:150px;inset-inline-start:6%;top:12%}
+.chhero .bub i:nth-child(2){width:70px;height:70px;inset-inline-start:24%;top:58%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.7),transparent 35%),var(--c);animation-delay:-3s}
+.chhero .bub i:nth-child(3){width:38px;height:38px;inset-inline-start:14%;top:76%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.7),transparent 35%),var(--v);animation-delay:-5s}
+.chhero .bub i:nth-child(4){width:240px;height:240px;inset-inline-start:-70px;bottom:-90px;opacity:.25;animation-delay:-2s}
+@keyframes flt{50%{transform:translate3d(0,-18px,0) scale(1.04)}}
+.chhero .ghost{position:absolute;inset-inline-end:-10px;top:50%;transform:translateY(-55%);font-size:clamp(200px,38vw,420px);font-weight:900;line-height:1;color:var(--k);opacity:.12}
+.chhero .eyebrow{margin:0;font-weight:700;color:var(--k);font-size:16px}
+.chhero h1{position:relative;font-size:clamp(32px,6vw,62px);line-height:1.3;margin:10px 0 18px;font-weight:900;max-width:15em}
+.stats{display:flex;gap:12px;padding:0;margin:0;list-style:none;flex-wrap:wrap}
+.stats li{background:var(--sf);border:1px solid var(--bd);border-radius:999px;padding:6px 16px;font-size:14px;color:var(--mu)}
+.stats b{color:var(--tx);font-size:18px;margin-inline-end:6px}
+.scrollcue{margin-top:34px;color:var(--mu);font-size:14px;display:flex;align-items:center;gap:10px}
+.scrollcue::after{content:"";width:22px;height:34px;border:2px solid var(--k);border-radius:12px;background:radial-gradient(circle,var(--k) 3px,transparent 4px) 50% 8px/8px 8px no-repeat;animation:cue 1.8s infinite}
+@keyframes cue{50%{background-position:50% 18px}}
+
+/* منابع پنهان */
+.src{margin:44px 0 10px;border-radius:22px;background:var(--sf);border:1px solid var(--bd);overflow:hidden}
+.src summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 18px;min-height:52px;font-weight:700}
+.src summary::-webkit-details-marker{display:none}
+.src summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--k);color:#fff;font-weight:900;transition:transform .3s}
+[data-theme=dark] .src summary::before{color:var(--bg)}
+.src[open] summary::before{transform:rotate(45deg)}
+.src summary em{font-style:normal;margin-inline-start:auto;color:var(--mu);font-size:14px}
+.src ol{list-style:none;margin:0;padding:4px 18px 16px;font-size:14px;line-height:1.85;color:var(--mu)}
+.src li{padding:8px 0;border-top:1px dashed var(--bd);overflow-wrap:anywhere}
+.src li.hit{background:var(--ks);border-radius:10px;padding-inline:8px;transition:background 1.5s}
+.fnn{display:inline-block;min-width:26px;font-weight:800;color:var(--k)}
+
+/* ناوبری پایین بخش */
+.pnav{position:relative;z-index:1;max-width:780px;margin:40px auto 0;padding-inline:22px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pnav a{display:block;text-decoration:none;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:24px;padding:14px 18px;min-height:76px;transition:transform .25s}
+.pnav a:hover{transform:translateY(-3px)}
+.pnav a small{display:block;color:var(--mu);font-size:13px}
+.pnav a b{font-size:15.5px;line-height:1.5;display:block}
+.pnav .nx{grid-column:2;text-align:end;background:linear-gradient(135deg,var(--ks),var(--sf))}
+
+/* نمودارها */
+.gf{margin:30px 0;padding:18px 18px 12px;background:var(--sf);border:1px solid var(--bd);border-radius:26px;position:relative;overflow:hidden}
+.gf::before{content:"";position:absolute;width:160px;height:160px;border-radius:50%;inset-inline-end:-60px;top:-70px;background:var(--ks);opacity:.8}
+.gf figcaption{position:relative;margin-bottom:8px}
+.gf figcaption b{display:block;font-size:18px;line-height:1.5}
+.gf figcaption span{display:block;font-size:14px;line-height:1.75;color:var(--mu)}
+.gbox{position:relative;min-height:120px}
+.gbox svg{display:block;width:100%;height:auto;overflow:visible}
+.gbox text{font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:0;fill:var(--tx)}
+.gbox .mu{fill:var(--mu)}
+.gsrc{font-size:13px;color:var(--mu);margin:6px 0 0}
+.rv{opacity:0;transform:translate3d(0,28px,0);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* خانه */
+#p0 .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding-inline:18px}
+.cover{position:relative;min-height:calc(100vh - 230px);display:grid;align-items:center;grid-template-columns:1.05fr .95fr;gap:20px}
+@media(max-width:860px){.cover{grid-template-columns:1fr}}
+.cover h1{font-size:clamp(36px,6.4vw,74px);line-height:1.25;margin:0 0 14px;font-weight:900}
+.cover h1 span{background:linear-gradient(90deg,var(--c),var(--m),var(--v));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cover .sub{font-size:clamp(18px,2.2vw,23px);line-height:1.8;color:var(--mu);max-width:30em;margin:0 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta a{display:inline-flex;align-items:center;min-height:52px;padding-inline:24px;border-radius:999px;font-weight:800;text-decoration:none}
+.cta .pri{background:var(--v);color:#fff;box-shadow:0 12px 30px -10px var(--v)}
+[data-theme=dark] .cta .pri{color:#0E0B22}
+.cta .sec{border:2px solid var(--bd);color:var(--tx)}
+.blobs{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.blobs i{position:absolute;border-radius:50%;animation:flt 10s ease-in-out infinite;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.8),transparent 30%),var(--b)}
+.blobs i:nth-child(1){--b:var(--v);width:62%;height:62%;inset-inline-end:4%;top:6%}
+.blobs i:nth-child(2){--b:var(--c);width:40%;height:40%;inset-inline-start:2%;top:46%;animation-delay:-4s}
+.blobs i:nth-child(3){--b:var(--m);width:22%;height:22%;inset-inline-end:10%;bottom:2%;animation-delay:-6s}
+.blobs i:nth-child(4){--b:var(--t);width:12%;height:12%;inset-inline-start:22%;top:12%;animation-delay:-2s}
+.blobs b{position:absolute;inset-inline-end:14%;top:26%;width:42%;color:#fff;font-size:clamp(16px,2vw,21px);line-height:1.6;font-weight:800;text-align:center}
+.peek{display:flex;justify-content:center;margin-top:-10px}
+.peek span{display:inline-flex;align-items:center;gap:10px;color:var(--mu);font-size:15px;background:var(--sf);border:1px solid var(--bd);border-radius:999px;padding:8px 18px;box-shadow:0 10px 30px -18px var(--v)}
+.peek span::after{content:"↓";font-weight:900;color:var(--c);animation:flt 1.6s infinite}
+.homesec{margin:70px 0}
+.homesec>h2{font-size:clamp(26px,3.6vw,40px);line-height:1.35;margin:0 0 6px;font-weight:900}
+.homesec>p{color:var(--mu);max-width:60ch;margin:0 0 20px}
+#heroBox{border-radius:32px;overflow:hidden}
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.chcard{position:relative;display:block;text-decoration:none;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:30px;padding:22px 20px 20px;min-height:200px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.chcard:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 24px 40px -24px var(--k)}
+.chcard::before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;inset-inline-start:-46px;bottom:-60px;background:var(--k);opacity:.18;transition:transform .5s}
+.chcard:hover::before{transform:scale(1.4)}
+.chcard .n{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--k);color:#fff;font-weight:900;font-size:20px;box-shadow:12px 10px 0 -6px var(--ks)}
+[data-theme=dark] .chcard .n{color:#0E0B22}
+.chcard b{display:block;font-size:18px;line-height:1.55;margin:14px 0 6px}
+.chcard small{color:var(--mu);font-size:13.5px}
+.quote{position:relative;margin:70px auto;max-width:880px;text-align:center;font-size:clamp(21px,3vw,31px);line-height:1.75;font-weight:800;padding:40px 28px;border-radius:40px;background:linear-gradient(135deg,var(--vs),var(--cs))}
+.quote small{display:block;font-size:14px;font-weight:500;color:var(--mu);margin-top:12px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;padding:0;list-style:none}
+.legend li{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:var(--sf);border:1px solid var(--bd);border-radius:999px;padding:4px 14px 4px 10px}
+.legend li i{width:14px;height:14px;border-radius:50%;background:var(--k)}
+
+/* فهرست کشویی */
+.toc{position:fixed;inset-block:0;inset-inline-start:0;width:min(420px,92vw);z-index:70;background:var(--sf);border-inline-end:1px solid var(--bd);transform:translate3d(105%,0,0);transition:transform .45s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:16px 16px 40px}
+.toc.open{transform:none}
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(14,11,34,.45);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.open{opacity:1;pointer-events:auto}
+.toc h2{font-size:20px;margin:6px 0 12px;display:flex;align-items:center;justify-content:space-between}
+.toc details{border-radius:18px;margin-bottom:8px;background:var(--bg)}
+.toc summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:10px 12px;min-height:48px;font-weight:700;line-height:1.5}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--k)}
+.toc ol{list-style:none;margin:0;padding:0 12px 10px}
+.toc ol a{display:block;padding:7px 12px;border-radius:12px;text-decoration:none;color:var(--tx);font-size:14.5px;line-height:1.6}
+.toc ol a:hover,.toc ol a[aria-current]{background:var(--ks)}
+.toc .x{position:static}
+.totop{position:fixed;z-index:55;inset-inline-start:16px;bottom:72px;width:50px;height:50px;border-radius:50%;border:0;background:var(--c);color:#17123D;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 12px 28px -10px var(--c);opacity:0;transform:scale(.6);pointer-events:none;transition:.3s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{html,body{overflow:visible;height:auto}.top,.bot,.toc,.scrim,.totop{display:none}.page{position:static;transform:none;visibility:visible;overflow:visible;box-shadow:none}.src{display:block}.src ol{display:block}}
+</style>
+</head>
+<body>
+<header class="top">
+ <button class="ib" id="bToc" aria-label="فهرست کتاب" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+ <button class="ib" id="bHome" aria-label="صفحه‌ی خانه"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg></button>
+ <div class="ttl" id="ttl" aria-live="polite"></div>
+ <button class="ib" id="bTheme" aria-label="تغییر حالت روشن و تیره"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z" fill="currentColor"/></svg></button>
+ <div class="prog" id="prog"></div>
+</header>
+<nav class="bot" aria-label="صفحه‌ها">
+ <button id="bFirst" aria-label="نخستین صفحه">⇥ <span class="lbl">آغاز</span></button>
+ <button id="bPrev" aria-label="صفحه‌ی قبلی">→ <span class="lbl">قبلی</span></button>
+ <span class="pg" id="pg"></span>
+ <button id="bNext" aria-label="صفحه‌ی بعدی"><span class="lbl">بعدی</span> ←</button>
+</nav>
+<div class="scrim" id="scrim"></div>
+<aside class="toc" id="toc" aria-label="فهرست کتاب"><h2>فهرست کتاب <button class="ib x" id="bTocX" aria-label="بستن فهرست">✕</button></h2><div id="tocList"></div></aside>
+<button class="totop" id="totop" aria-label="بازگشت به بالای صفحه">↑</button>
+
+<main id="book">
+<section class="page g-c" id="p0" data-i="0" tabindex="-1">
+ <div class="wrap">
+  <div class="cover">
+   <div>
+    <p class="eyebrow" style="color:var(--c);font-weight:800;margin:0 0 8px">کتابی درباره‌ی عدالت آموزشی</p>
+    <h1>آموزش؛ <span>حق یا امتیاز؟</span></h1>
+    <p class="sub">الگوگیری از آموزش چین برای عدالت آموزشی ایران: آنچه می‌توان آزمود، به چه ترتیب و با چه هشداری.</p>
+    <div class="cta"><a class="pri" href="#intro-1">شروع خواندن</a><a class="sec" href="#toc-page">فهرست فصل‌ها</a></div>
+   </div>
+   <div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i><b>فرصت آموزشی نباید به توان پرداخت خانواده گره بخورد</b></div>
+  </div>
+  <div class="peek"><span>نقشه‌ی کتاب، فصل‌ها و نمودارها پایین‌ترند</span></div>
+  <section class="homesec rv"><h2>نقشه‌ی کتاب</h2><p>هر گره یک فصل است و هر خط یعنی فصلی بر پایه‌ی فصل دیگر ساخته شده است. روی گره بزنید تا معرفی شود و دوباره بزنید تا باز شود.</p><div id="heroBox"></div></section>
+  <blockquote class="quote rv">پرسش این نیست که مدرسه‌ی غیردولتی باشد یا نه؛ پرسش این است که دولت چه چیزی را نباید از دست بدهد.<small>از نتیجه‌گیری کتاب</small></blockquote>
+  <section class="homesec rv" id="toc-page"><h2>فصل‌ها</h2><p>کتاب از چارچوب نظری به تاریخ و وضع ایران می‌رود، سپس نظام آموزش چین را می‌سنجد و در پایان برنامه‌ای آزمودنی برای ایران پیشنهاد می‌کند.</p><ul class="legend" id="legend"></ul><div class="chgrid" id="chgrid"></div></section>
+  <section class="homesec rv"><h2>نقشه‌ی نمودارها</h2><p>هر نمودار به پرسشی جواب می‌دهد که متن به‌تنهایی سخت‌تر جواب می‌دهد. روی هر کارت بزنید تا به جای نمودار در کتاب بروید.</p><div class="chgrid" id="gmap"></div></section>
+ </div>
+</section>
+<!--PAGES-->
+</main>
+
+<script>/*AZJS*/</script>
+<script>
+/*DATA*/
+(function(){
+'use strict';
+var FA=function(s){return String(s).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+var P=[].slice.call(document.querySelectorAll('.page')),N=P.length,cur=-1;
+var CH=BOOK.chapters,PG=BOOK.pages,GC={f:'var(--t)',i:'var(--c)',c:'var(--v)',p:'var(--m)'};
+var idOf=function(i){return i===0?'':PG[i-1].id};
+var $=function(id){return document.getElementById(id)};
+var SH=function(h){return h.replace(/^[۰-۹0-9]+(\.[۰-۹0-9]+)?\.\s*/,'')};
+
+/* تم */
+function setTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('azb-theme',t)}catch(e){}redrawAll()}
+var st=null;try{st=localStorage.getItem('azb-theme')}catch(e){}
+document.documentElement.setAttribute('data-theme',st||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+$('bTheme').onclick=function(){setTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')};
+
+/* ناوبری پایین هر بخش */
+function lab(i){if(i===0)return 'خانه';var p=PG[i-1],c=CH[p.ch];return c.label+'، '+(p.h==='درآمد'?c.title:SH(p.h))}
+P.forEach(function(sec,i){var nav=sec.querySelector('.pnav');if(!nav)return;var h='';
+ if(i>0)h+='<a href="#'+(idOf(i-1)||'home')+'"><small>→ قبلی</small><b>'+lab(i-1)+'</b></a>';
+ if(i<N-1)h+='<a class="nx" href="#'+idOf(i+1)+'"><small>بعدی ←</small><b>'+lab(i+1)+'</b></a>';
+ nav.innerHTML=h});
+
+/* مسیریابی و لغزش صفحه‌ها */
+function go(i,push){
+ i=Math.max(0,Math.min(N-1,i));if(i===cur)return;var prev=cur;cur=i;
+ P.forEach(function(p,k){p.classList.remove('down');if(k!==i&&k!==prev){p.classList.remove('on','under');p.setAttribute('aria-hidden','true')}});
+ var np=P[i];
+ if(prev>=0){var op=P[prev];
+  if(i>prev){op.classList.remove('on');op.classList.add('under');np.classList.remove('under');np.scrollTop=0;np.classList.add('on')}
+  else{np.classList.remove('on');np.classList.add('under');void np.offsetWidth;op.classList.remove('on');op.classList.add('down');
+   setTimeout(function(){if(cur!==prev)op.classList.remove('down')},reduce?0:760);
+   requestAnimationFrame(function(){np.classList.remove('under');np.classList.add('on')})}
+  setTimeout(function(){if(cur===i&&prev!==i){op.classList.remove('under');op.setAttribute('aria-hidden','true')}},reduce?0:780);
+ } else np.classList.add('on');
+ np.setAttribute('aria-hidden','false');
+ var h=i===0?'#home':'#'+PG[i-1].id;if(push!==false&&location.hash!==h){try{location.hash=h}catch(e){}}
+ $('ttl').innerHTML=i===0?'<b>آموزش؛ حق یا امتیاز؟</b>':'<b>'+CH[PG[i-1].ch].label+'</b>، '+(PG[i-1].h==='درآمد'?CH[PG[i-1].ch].title:SH(PG[i-1].h));
+ $('pg').textContent=FA(i+1)+' از '+FA(N);
+ $('bFirst').disabled=$('bPrev').disabled=i===0;$('bNext').disabled=i===N-1;
+ [].forEach.call(document.querySelectorAll('.toc ol a'),function(a){a.toggleAttribute('aria-current',a.getAttribute('href')===h)});
+ drawIn(np);onScroll();setTimeout(function(){try{np.focus({preventScroll:true})}catch(e){}},50);
+}
+function idx(h){h=decodeURIComponent((h||'').replace(/^#/,''));if(!h||h==='home')return 0;for(var i=0;i<PG.length;i++)if(PG[i].id===h)return i+1;return -1}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href');
+ if(a.closest('.fr')){e.preventDefault();openNote(a);return}
+ if(h==='#toc-page'){e.preventDefault();var t=$('toc-page');if(cur!==0)go(0);setTimeout(function(){P[0].scrollTo({top:t.offsetTop-70,behavior:reduce?'auto':'smooth'})},cur===0?0:800);return}
+ var k=idx(h);if(k>=0){e.preventDefault();go(k);closeToc()}});
+window.addEventListener('hashchange',function(){var k=idx(location.hash);if(k>=0)go(k,false)});
+$('bFirst').onclick=function(){go(0)};$('bHome').onclick=function(){go(0)};
+$('bPrev').onclick=function(){go(cur-1)};$('bNext').onclick=function(){go(cur+1)};
+document.addEventListener('keydown',function(e){if(e.target.closest('input,textarea,summary,button'))return;
+ if(e.key==='ArrowLeft')go(cur+1);else if(e.key==='ArrowRight')go(cur-1);else if(e.key==='Escape')closeToc()});
+
+/* پانویس: باز کردن منابع پنهان و رفتن به همان پانویس */
+function openNote(a){var sec=a.closest('.page'),d=sec.querySelector('.src');if(!d)return;d.open=true;
+ var li=d.querySelector('li[value="'+a.dataset.n+'"]');if(!li)return;li.classList.add('hit');setTimeout(function(){li.classList.remove('hit')},2200);
+ sec.scrollTo({top:li.getBoundingClientRect().top-sec.getBoundingClientRect().top+sec.scrollTop-120,behavior:reduce?'auto':'smooth'})}
+
+/* فهرست */
+var tl='';CH.forEach(function(c,ci){tl+='<details class="g-'+c.group+'"'+(ci===0?' open':'')+'><summary><i></i>'+c.label+'، '+c.title+'</summary><ol>';
+ c.secs.forEach(function(s){tl+='<li><a href="#'+PG[s.i].id+'">'+(s.h==='درآمد'?'آغاز فصل':s.h)+'</a></li>'});tl+='</ol></details>'});
+$('tocList').innerHTML='<p style="margin:0 0 10px"><a href="#home">صفحه‌ی خانه</a></p>'+tl;
+function openToc(){$('toc').classList.add('open');$('scrim').classList.add('open');$('bToc').setAttribute('aria-expanded','true');var c=$('toc').querySelector('[aria-current]');if(c){c.closest('details').open=true}}
+function closeToc(){$('toc').classList.remove('open');$('scrim').classList.remove('open');$('bToc').setAttribute('aria-expanded','false')}
+$('bToc').onclick=openToc;$('bTocX').onclick=closeToc;$('scrim').onclick=closeToc;
+
+/* خانه: کارت فصل‌ها، راهنما، نقشه‌ی نمودار */
+$('legend').innerHTML=Object.keys(BOOK.groups).map(function(g){return '<li class="g-'+g+'"><i></i>'+BOOK.groups[g]+'</li>'}).join('');
+$('chgrid').innerHTML=CH.map(function(c){var n=c.label.indexOf('فصل')===0?c.label.replace('فصل ',''):(c.key==='intro'?'آ':'پ');
+ return '<a class="chcard g-'+c.group+'" href="#'+PG[c.first].id+'"><span class="n" aria-hidden="true">'+n+'</span><b>'+c.label+': '+c.title+'</b><small>'+BOOK.groups[c.group]+' · '+FA(c.secs.length)+' بخش</small></a>'}).join('');
+$('gmap').innerHTML=BOOK.graphs.map(function(g){var p=PG[g.p],c=CH[p.ch];return '<a class="chcard g-'+c.group+'" href="#'+p.id+'" data-gfocus="'+g.id+'"><span class="n" aria-hidden="true">◔</span><b>'+g.t+'</b><small>'+c.label+' · '+p.h+'</small></a>'}).join('');
+document.addEventListener('click',function(e){var a=e.target.closest('[data-gfocus]');if(!a)return;var id=a.dataset.gfocus;setTimeout(function(){var f=$(id),s=f.closest('.page');s.scrollTo({top:f.offsetTop-80,behavior:reduce?'auto':'smooth'})},reduce?50:850)});
+
+/* هیروی صورت فلکی: ساختار کتاب از خود فهرست */
+var dep={ch01:['intro'],ch02:['ch01'],ch03:['ch01','ch02'],ch04:['ch01'],ch05:['ch04'],ch06:['ch03','ch04','ch05'],ch07:['ch06'],conc:['ch07']};
+var hc={f:'#2FD4C8',i:'#FF7A5C',c:'#A28BFF',p:'#F27BC0'};
+try{AZG.hero($('heroBox'),{title:'از حق تا برنامه',lead:'چارچوب، ایران، چین، و انتقال: نُه بخش کتاب و پیوند میانشان.',
+ groups:Object.keys(BOOK.groups).map(function(g){return {id:g,label:BOOK.groups[g],color:hc[g]}}),
+ nodes:CH.map(function(c){return {id:c.key,label:c.label+': '+c.title,group:c.group,from:dep[c.key]||[]}}),
+ unit:{nodes:'بخش',groups:'گروه',edges:'پیوند'},openLabel:'خواندن',
+ onOpen:function(id){CH.forEach(function(c){if(c.key===id)go(c.first+1)})}})}catch(e){console.warn(e)}
+
+/* اسکرول: پیشرفت، ظهور تدریجی، دکمه‌ی بالا، شناوری حباب‌ها */
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12}):null;
+function prepRv(sec){[].forEach.call(sec.querySelectorAll('.prose>p,.prose>ul,.prose>ol,.prose>h3,.tw,.src,.pnav,.prose>.tw'),function(el){if(!el.classList.contains('rv'))el.classList.add('rv')});
+ [].forEach.call(sec.querySelectorAll('.rv:not(.in)'),function(el){if(io&&!reduce)io.observe(el);else el.classList.add('in')})}
+function onScroll(){var s=P[cur];if(!s)return;var max=s.scrollHeight-s.clientHeight,r=max>0?s.scrollTop/max:0;
+ $('prog').style.transform='scaleX('+r+')';$('totop').classList.toggle('show',s.scrollTop>600);
+ if(!reduce){var b=s.querySelectorAll('.bgb i');for(var k=0;k<b.length;k++)b[k].style.transform='translate3d(0,'+(-s.scrollTop*(0.15+k*.12))+'px,0)';
+  var g=s.querySelector('.chhero .ghost');if(g)g.style.transform='translateY(calc(-55% + '+(s.scrollTop*.35)+'px))'}}
+P.forEach(function(s){s.addEventListener('scroll',onScroll,{passive:true})});
+$('totop').onclick=function(){P[cur].scrollTo({top:0,behavior:reduce?'auto':'smooth'})};
+
+/* ---------- نمودارها ---------- */
+var NS='http://www.w3.org/2000/svg';
+function S(tag,a,p){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function T(p,x,y,s,o){o=o||{};var t=S('text',{x:x,y:y,'font-size':o.fs||14,'font-weight':o.fw||400,'text-anchor':o.a||'start',fill:o.fill||'var(--tx)',direction:'rtl'},p);t.textContent=s;if(o.cls)t.setAttribute('class',o.cls);return t}
+function svgFor(box,h,label){box.innerHTML='';var w=Math.max(280,box.clientWidth);var s=S('svg',{viewBox:'0 0 '+w+' '+h,role:'img','aria-label':label},box);return {s:s,w:w}}
+function grow(el,attr,to,delay){if(reduce){el.setAttribute(attr,to);return}el.setAttribute(attr,0);setTimeout(function(){el.style.transition='all .9s cubic-bezier(.2,.8,.2,1)';el.setAttribute(attr,to)},40+(delay||0))}
+function src(box,t){var p=document.createElement('p');p.className='gsrc';p.textContent=t;box.appendChild(p)}
+/* افقی: برچسب سمت راست، نوار به سمت چپ رشد می‌کند */
+function hbars(box,rows,o){if(box.clientWidth<560)return hbarsN(box,rows,o);var lw=Math.min(190,box.clientWidth*.42),rh=o.rh||46,h=rows.length*rh+10;
+ var r=svgFor(box,h,o.aria),s=r.s,w=r.w,bw=w-lw-70,mx=o.max;
+ rows.forEach(function(d,k){var y=k*rh+8;
+  if(d.head){T(s,w,y+rh*.62,d.label,{fw:800,fs:14.5,fill:d.col});return}
+  T(s,w,y+rh*.58,d.label,{fs:14,cls:'mu',fill:'var(--mu)'});
+  var len=Math.max(3,bw*d.v/mx),x=w-lw;
+  S('rect',{x:x-bw,y:y+8,width:bw,height:rh-20,rx:(rh-20)/2,fill:'var(--azg-sf2)'},s);
+  var b=S('rect',{x:x-len,y:y+8,width:len,height:rh-20,rx:(rh-20)/2,fill:d.col},s);
+  if(!reduce){b.style.transformBox='fill-box';b.style.transformOrigin='100% 50%';b.style.transform='scaleX(0)';setTimeout(function(){b.style.transition='transform 1s cubic-bezier(.2,.8,.2,1) '+(k*70)+'ms';b.style.transform='scaleX(1)'},30)}
+  T(s,x-len-8,y+rh*.58,d.t||FA(d.v),{fw:800,fs:14.5});
+ });
+ if(o.line!=null){var lx=w-lw-bw*o.line/mx;S('line',{x1:lx,x2:lx,y1:0,y2:h,stroke:'var(--c)','stroke-width':2,'stroke-dasharray':'5 5'},s);T(s,lx-6,14,o.lineLabel,{fs:13,fw:700,fill:'var(--c)',a:'start'})}
+}
+function hbarsN(box,rows,o){var y=o.line!=null?26:4,items=[];rows.forEach(function(d){items.push([d,y]);y+=d.head?34:58});
+ var r=svgFor(box,y+6,o.aria),s=r.s,w=r.w,bw=w-80;
+ items.forEach(function(it,k){var d=it[0],yy=it[1];if(d.head){T(s,w,yy+22,d.label,{fw:800,fs:14.5,fill:d.col});return}
+  T(s,w,yy+18,d.label,{fs:13.5,fill:'var(--mu)'});var len=Math.max(4,bw*d.v/o.max);
+  S('rect',{x:w-bw,y:yy+28,width:bw,height:18,rx:9,fill:'var(--azg-sf2)'},s);S('rect',{x:w-len,y:yy+28,width:len,height:18,rx:9,fill:d.col},s);
+  T(s,w-len-8,yy+43,d.t||FA(d.v),{fw:800,fs:14})});
+ if(o.line!=null){var lx=w-bw*o.line/o.max;S('line',{x1:lx,x2:lx,y1:22,y2:y,stroke:'var(--c)','stroke-width':2,'stroke-dasharray':'5 5'},s);T(s,w,16,'خط‌چین: '+o.lineLabel,{fs:13,fw:700,fill:'var(--c)'})}}
+var DRAW={
+ 'g-pirls':function(box){var d=[{l:'پایگاه پایین',sh:55,v:381,c:'var(--c)'},{l:'پایگاه میانه',sh:37,v:445,c:'var(--m)'},{l:'پایگاه بالا',sh:7,v:493,c:'var(--v)'}];
+  var h=250,r=svgFor(box,h,'نمره‌ی خواندن پرلز ۲۰۲۱: پایین ۳۸۱ با ۵۵ درصد، میانه ۴۴۵ با ۳۷ درصد، بالا ۴۹۳ با ۷ درصد دانش‌آموزان'),s=r.s,w=r.w;
+  var lo=350,hi=520,X=function(v){return w-24-(v-lo)/(hi-lo)*(w-48)};
+  S('line',{x1:20,x2:w-20,y1:200,y2:200,stroke:'var(--bd)','stroke-width':2},s);
+  [375,400,425,450,475,500].forEach(function(v){S('line',{x1:X(v),x2:X(v),y1:195,y2:205,stroke:'var(--bd)','stroke-width':2},s);T(s,X(v),228,FA(v),{a:'middle',fs:13,fill:'var(--mu)'})});
+  T(s,w-20,246,'نمره‌ی خواندن ←',{fs:13,fill:'var(--mu)'});
+  var R=Math.min(78,w/7);
+  d.forEach(function(e,k){var rr=Math.max(14,R*Math.sqrt(e.sh/55)),cx=X(e.v),cy=118;
+   var c=S('circle',{cx:cx,cy:cy,r:rr,fill:e.c,'fill-opacity':.88},s);grow(c,'r',rr,k*180);
+   S('line',{x1:cx,x2:cx,y1:cy+rr,y2:200,stroke:e.c,'stroke-width':2,'stroke-dasharray':'3 4'},s);
+   T(s,cx,cy-rr-26,e.l,{a:'middle',fw:800,fs:14});T(s,cx,cy-rr-8,FA(e.sh)+'٪ · '+FA(e.v),{a:'middle',fs:13.5,fill:'var(--mu)'})});
+  src(box,'منبع: IEA، پرلز ۲۰۲۱ (فصل ۳، پانویس ۷)؛ رقم گروه میانه از فصل ۷.')},
+ 'g-dipl':function(box){hbars(box,[{label:'سیستان و بلوچستان',v:58,col:'var(--c)',t:FA('58')+'٪'},{label:'سه دهک پایین درآمدی',v:40.1,col:'var(--m)',t:'۴۰٫۱٪'},{label:'کل کشور',v:27.6,col:'var(--v)',t:'۲۷٫۶٪'},{label:'سه دهک بالای درآمدی',v:20,col:'var(--t)',t:'۲۰٪'}],{max:65,aria:'درصد بی‌دیپلم ۱۸ تا ۲۴ ساله در ۱۴۰۲: سیستان و بلوچستان ۵۸، سه دهک پایین ۴۰٫۱، کل کشور ۲۷٫۶، سه دهک بالا ۲۰'});
+  src(box,'منبع: مرکز پژوهش‌های مجلس، به نقل فصل ۳ (پانویس‌های ۱۰ و ۱۱).')},
+ 'g-gpa':function(box){var d=[['استعدادهای درخشان (سمپاد)',16.14,17.41,'var(--v)'],['نمونه‌دولتی',14.17,15.86,'var(--m)'],['غیردولتی',10.37,11.22,'var(--c)'],['دولتی عادی',8.96,9.94,'var(--t)']];
+  var lw=Math.min(200,box.clientWidth*.4),rh=52,h=d.length*rh+44,r=svgFor(box,h,'معدل نهایی دوازدهم: سمپاد ۱۶٫۱۴ و ۱۷٫۴۱، نمونه‌دولتی ۱۴٫۱۷ و ۱۵٫۸۶، غیردولتی ۱۰٫۳۷ و ۱۱٫۲۲، دولتی عادی ۸٫۹۶ و ۹٫۹۴'),s=r.s,w=r.w;
+  var lo=8,hi=18,X=function(v){return w-lw-14-(v-lo)/(hi-lo)*(w-lw-40)},fn=function(v){return FA(v.toFixed(2)).replace('.','٫')};
+  [8,10,12,14,16,18].forEach(function(v){S('line',{x1:X(v),x2:X(v),y1:4,y2:h-30,stroke:'var(--bd)'},s);T(s,X(v),h-10,FA(v),{a:'middle',fs:13,fill:'var(--mu)'})});
+  d.forEach(function(e,k){var y=k*rh+30;T(s,w,y+5,e[0],{fs:14,fill:'var(--mu)'});
+   var ln=S('line',{x1:X(e[1]),x2:X(e[1]),y1:y,y2:y,stroke:e[3],'stroke-width':6,'stroke-linecap':'round','stroke-opacity':.45},s);
+   if(reduce)ln.setAttribute('x2',X(e[2]));else setTimeout(function(){ln.style.transition='all 1s';ln.setAttribute('x2',X(e[2]))},100+k*120);
+   S('circle',{cx:X(e[1]),cy:y,r:7,fill:'var(--sf)',stroke:e[3],'stroke-width':3},s);
+   var c2=S('circle',{cx:X(e[2]),cy:y,r:10,fill:e[3]},s);grow(c2,'r',10,400+k*120);
+   T(s,X(e[2])-14,y+5,fn(e[2]),{fw:800,fs:14,a:'end'})});
+  src(box,'منبع: مرکز ارزشیابی وزارت آموزش و پرورش به نقل رسانه‌ها (فصل ۳، پانویس ۱۵).')},
+ 'g-score':function(box){var R=[['الف. بی‌شهریه کردن مدرسه‌ی دولتی',[3,5,3,3],'b'],['ب. قرعه به‌جای گزینش',[3,3,3,3],'b'],['پ. سرانه‌ی همراه دانش‌آموز',[3,5,3,3],'b'],['ت. داده‌ی عمومی و پاسخ‌خواهی',[3,3,3,3],'b'],['چ. خدمات پس از مدرسه',[3,3,3,3],'b'],['ح۱. آزمون ورودی هفتم',[5,5,3,1],'e'],['ح۲. آزمون ورودی دهم',[5,5,3,1],'e'],['ج. مهار کلاس خصوصی',[1,3,1,3],'e'],['ث. سقف سهم مدرسه‌ی خصوصی',[1,3,1,1],'e']];
+  var cols=['var(--v)','var(--m)','var(--c)','var(--t)'],names=['م۲ توان مالی و اداری','م۳ جمعیت و جغرافیا','م۴ ائتلاف','م۵ اثر بر نابرابری'];
+  var lw=Math.min(230,box.clientWidth*.46),rh=40,top=30,h=R.length*rh+top+58,r=svgFor(box,h,'جمع نمره‌ی معیارهای ۲ تا ۵ برای نه ابزار؛ پنج ابزار بومی‌سازی اساسی و چهار ابزار الهام‌گیری مفهومی'),s=r.s,w=r.w,bw=w-lw-40,u=bw/20;
+  var tx=w-lw-12*u;S('line',{x1:tx,x2:tx,y1:top-8,y2:top+R.length*rh,stroke:'var(--tx)','stroke-width':2,'stroke-dasharray':'6 5'},s);T(s,tx-6,top-12,'مرز ۱۲',{fs:13,fw:800});
+  R.forEach(function(e,k){var y=top+k*rh,x=w-lw,tot=0;T(s,w,y+rh*.6,e[0],{fs:13.5,fw:e[2]==='b'?800:400,fill:e[2]==='b'?'var(--tx)':'var(--mu)'});
+   e[1].forEach(function(v,j){var seg=S('rect',{x:x-(tot+v)*u+1,y:y+7,width:v*u-2,height:rh-14,rx:8,fill:cols[j],'fill-opacity':e[2]==='b'?1:.45},s);
+    if(!reduce){seg.style.opacity=0;setTimeout(function(){seg.style.transition='opacity .5s';seg.style.opacity=1},k*80+j*120)}tot+=v});
+   T(s,x-tot*u-8,y+rh*.6,FA(tot),{fw:900,fs:15})});
+  var ly=top+R.length*rh+22,lx=w;names.forEach(function(n,j){var gx=w-(j%2)*(w/2),gy=ly+Math.floor(j/2)*24;S('circle',{cx:gx-6,cy:gy-5,r:6,fill:cols[j]},s);T(s,gx-18,gy,n,{fs:13,fill:'var(--mu)'})});
+  src(box,'نوار پررنگ: «بومی‌سازی اساسی»؛ نوار کم‌رنگ: «الهام‌گیری مفهومی». نمره‌ها تفسیر نویسنده‌اند (جدول همین بخش).')},
+ 'g-order':function(box){AZG.dag(box,{nodes:[
+   {id:'pa',label:'پایه‌ی پیش از هر ابزار',group:4,from:[]},
+   {id:'s',label:'سرانه‌ی جبرانی',group:1,from:['pa']},{id:'d',label:'داده‌ی عمومی مدرسه‌ها',group:1,from:['pa']},
+   {id:'f',label:'بی‌شهریه کردن مدرسه‌ی دولتی',group:1,from:['s']},
+   {id:'q',label:'قرعه به‌جای گزینش',group:2,from:['s','d']},{id:'k',label:'خدمات رایگان پس از مدرسه',group:2,from:['s']},
+   {id:'m',label:'مهار کلاس خصوصی',group:3,from:['k']},{id:'e',label:'آزمون ورودی هفتم و دهم',group:3,from:['q']},
+   {id:'o',label:'علنی کردن پول کرسی خریداری‌شده',group:3,from:['q','k']}]});
+  src(box,'رنگ‌ها: سبزآبی پایه (واریز سرانه به مدرسه و داده‌ی پایگاه خانواده)، بنفش افق اول، نارنجی افق دوم، سرخابی افق سوم. ترتیب از متن فصل ۷؛ پیکان یعنی پس از مبدأ یا هم‌زمان با آن.')},
+ 'g-sarane':function(box){var d=[['۱۴۰۲',1.2],['۱۴۰۳',4.9],['۱۴۰۴',11],['۱۴۰۵',26]],h=230,r=svgFor(box,h,'اعتبار سرانه‌ی آموزشی: ۱۴۰۲ حدود ۱٫۲، ۱۴۰۳ حدود ۴٫۹، ۱۴۰۴ حدود ۱۱ و ۱۴۰۵ حدود ۲۶ هزار میلیارد تومان'),s=r.s,w=r.w;
+  var step=(w-40)/d.length,R=Math.min(82,step*.48);
+  d.forEach(function(e,k){var cx=w-20-step*(k+.5),rr=Math.max(8,R*Math.sqrt(e[1]/26)),cy=150-rr;
+   var c=S('circle',{cx:cx,cy:cy,r:rr,fill:['var(--t)','var(--v)','var(--m)','var(--c)'][k]},s);grow(c,'r',rr,k*200);
+   T(s,cx,cy-rr-10,FA(String(e[1]).replace('.','٫')),{a:'middle',fw:900,fs:16});T(s,cx,186,e[0],{a:'middle',fs:14,fill:'var(--mu)'})});
+  T(s,w-20,220,'هزار میلیارد تومان، ارقام اسمی',{fs:13,fill:'var(--mu)'});
+  src(box,'منبع: خبرگزاری مهر، ۲۴ آبان ۱۴۰۵، گفته‌ی سخنگوی وزارت (فصل ۷، پانویس ۲).')},
+ 'g-cost':function(box){var H=function(l,c){return {head:1,label:l,col:c}},B=function(l,v,c){return {label:l,v:v,col:c,t:FA(String(v).replace('.','٫'))+' همت'}};
+  hbars(box,[H('بی‌شهریه کردن واقعی مدرسه‌ی دولتی','var(--c)'),B('جبران ۱ میلیون برای هر دانش‌آموز',14,'var(--c)'),B('۲ میلیون',28,'var(--c)'),B('۴ میلیون',55,'var(--c)'),
+   H('سرانه‌ی جبرانی (افزایش اعتبار ۱۴۰۵)','var(--v)'),B('۱۰ درصد',2.6,'var(--v)'),B('۲۵ درصد',6.5,'var(--v)'),B('۵۰ درصد',13,'var(--v)'),
+   H('ساعت اضافه‌ی معلم برای خدمات پس از مدرسه','var(--m)'),B('۱۰ هزار دبیر',0.5,'var(--m)'),B('۵۰ هزار دبیر',2.5,'var(--m)'),B('۱۰۰ هزار دبیر',4.9,'var(--m)')],
+   {max:60,rh:40,line:26,lineLabel:'کل اعتبار سرانه‌ی ۱۴۰۵ (۲۶)',aria:'برآورد سناریویی هزینه‌ی سالانه‌ی سه ابزار به همت'});
+  src(box,'برآورد سناریویی نویسنده (فرض‌ها در متن همین بخش)؛ جای داده‌ی رسمی را نمی‌گیرد.')}
+};
+var drawn={};
+function drawIn(sec){[].forEach.call(sec.querySelectorAll('.gbox'),function(b){if(drawn[b.dataset.g])return;
+ if(sec.classList.contains('on')||sec.id==='p0'){try{DRAW[b.dataset.g](b);drawn[b.dataset.g]=1}catch(e){console.warn(e)}}});prepRv(sec)}
+function redrawAll(){drawn={};[].forEach.call(document.querySelectorAll('.page.on'),drawIn)}
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(redrawAll,250)});
+
+var k0=idx(location.hash);go(k0<0?0:k0,false);
+})();
+</script>
+</body>
+</html>
